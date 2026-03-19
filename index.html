@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora de Reposição</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Calculadora de Ponto de Reposição</h1>
+
+<div class="container">
+
+<label>Consumo médio diário</label>
+<input id="consumo" type="number">
+
+<label>Lead time (dias)</label>
+<input id="leadtime" type="number">
+
+<label>Estoque de segurança</label>
+<input id="seguranca" type="number">
+
+<button onclick="calcular()">Calcular</button>
+
+<h2 id="resultado"></h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
